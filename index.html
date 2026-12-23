@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="陳 · 毛孩子图鉴：一只猫和一只狗的日常观察日记">
+  <meta name="theme-color" content="#5A2A49">
+  <title>陳 · 毛孩子图鉴</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 顶部阅读进度条 -->
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <!-- 自定义光标（仅桌面端显示，触屏自动隐藏） -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <!-- 点击爪印粒子层 -->
+  <div class="paw-layer" id="pawLayer" aria-hidden="true"></div>
+
+  <header>
+    <div class="wrap nav">
+      <div class="logo"><span class="logo-mark"></span>陳 · 小动物观察日记</div>
+      <nav>
+        <ul>
+          <li><a href="#about">关于</a></li>
+          <li><a href="#courses">毛孩子</a></li>
+          <li><a href="#stats">日常</a></li>
+          <li><a href="#contact">联系</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 首屏 Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <!-- 漂浮的小爪印装饰 -->
+    <div class="hero-float" aria-hidden="true">
+      <span class="float-paw fp-1"></span>
+      <span class="float-paw fp-2"></span>
+      <span class="float-paw fp-3"></span>
+      <span class="float-paw fp-4"></span>
+      <span class="float-paw fp-5"></span>
+      <span class="float-paw fp-6"></span>
+    </div>
+    <div class="hero-content reveal">
+      <!-- 圆形头像：鼠标悬停时放大 -->
+      <a class="hero-avatar" href="#about" aria-label="关于我">
+        <span class="avatar-ring" role="img" aria-label="我家猫主子的头像">
+          <span class="avatar-img"></span>
+        </span>
+      </a>
+      <h1 class="hero-name">陳</h1>
+      <p class="hero-subtitle">铲屎官 ｜ 猫狗双全</p>
+      <p class="hero-tagline">一个被小动物治愈的人 —— 白天写代码，晚上被猫踩着键盘</p>
+      <div class="hero-actions">
+        <a href="#courses" class="btn btn-primary">看看毛孩子</a>
+        <a href="#contact" class="btn btn-ghost">联系我</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">向下滚动</div>
+  </section>
+
+  <!-- 关于我 -->
+  <section class="section about" id="about">
+    <div class="container reveal">
+      <h2 class="section-title">关于我</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>我是一个很喜欢小动物的人。家里有一只猫和一只狗，猫负责在我写代码的时候趴在键盘上，狗负责在我心情不好的时候把脑袋塞进我怀里。它们不会说话，但比谁都懂我。</p>
+          <p>这个网站用来记录它们：第一次到家、第一次洗澡、第一次在公园里撒欢。小动物的时间很短，所以想把每一天都记下来。</p>
+        </div>
+        <ul class="about-meta">
+          <li><span class="meta-label">家庭成员</span><span class="meta-value">一只猫 · 一只狗</span></li>
+          <li><span class="meta-label">猫主子</span><span class="meta-value">狸花，三岁，爱睡键盘</span></li>
+          <li><span class="meta-label">狗子</span><span class="meta-value">金毛，两岁，见谁都摇尾巴</span></li>
+          <li><span class="meta-label">开始养宠</span><span class="meta-value">2019 年</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 我的课程 -->
+  <section class="section courses" id="courses">
+    <div class="container reveal">
+      <h2 class="section-title">我的毛孩子</h2>
+      <p class="section-subtitle">两位家庭成员以及散步的柯基</p>
+      <div class="course-grid">
+        <article class="course-card">
+				<div class="thumb thumb-1"></div>
+          <div class="course-index">01</div>
+          <h3 class="course-title">猫主子的一天</h3>
+          <p class="course-desc">早上六点准时踩脸叫起床，白天睡满十八小时，晚上十二点开始跑酷。</p>
+          <span class="course-tag">猫</span>
+        </article>
+        <article class="course-card">
+				<div class="thumb thumb-2"></div>
+          <div class="course-index">02</div>
+          <h3 class="course-title">两只小狗的下午</h3>
+          <p class="course-desc">在花丛里滚了一身草，笑得像两个刚放假的小孩，回家还得洗一遍澡。</p>
+          <span class="course-tag">狗</span>
+        </article>
+        <article class="course-card">
+				<div class="thumb thumb-3"></div>
+          <div class="course-index">03</div>
+          <h3 class="course-title">公园里的柯基</h3>
+          <p class="course-desc">遛弯时遇到的短腿小可爱，追着自己的影子跑了整整一圈，谁也不理。</p>
+          <span class="course-tag">散步</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据统计 -->
+  <section class="section stats" id="stats">
+    <div class="container reveal">
+      <h2 class="section-title">小动物数据</h2>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-number" data-target="2019">0</div>
+          <div class="stat-label">开始养宠年份</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="3">0</div>
+          <div class="stat-label">出镜小动物（只）</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="365">0</div>
+          <div class="stat-label">每天被萌到（天）</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系方式 -->
+  <section class="section contact" id="contact">
+    <div class="container reveal">
+      <h2 class="section-title">联系方式</h2>
+      <p class="contact-text">想交流猫粮推荐、遛狗路线，或者单纯想看看猫片，都可以找我。</p>
+      <a class="contact-email" href="mailto:pet@example.com">pet@example.com</a>
+      <p class="contact-org">陳 · 毛孩子图鉴 · 猫狗双全</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2024 陳 · 毛孩子图鉴</p>
+  </footer>
+  <button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
+<!-- （注：内容由AI生成） -->
